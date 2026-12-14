@@ -1,0 +1,5 @@
+#!/bin/bash
+
+./u-root/u-root -o controlplane.cpio u-root/cmds/core/* \
+  ./kubernetes/cmd/kube-{apiserver,controller-manager,scheduler} \
+  ./etcd/server # ./flannel ./coredns
