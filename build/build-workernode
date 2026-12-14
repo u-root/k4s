@@ -1,0 +1,4 @@
+#!/bin/bash
+
+./u-root/u-root -o workernode.cpio u-root/cmds/core/* \
+  ./kubernetes/cmd/kubelet ./containerd/cmd/containerd ./runc
